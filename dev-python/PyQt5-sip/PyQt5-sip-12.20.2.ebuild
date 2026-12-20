@@ -7,11 +7,11 @@ inherit distutils-r1
 
 DESCRIPTION="The sip module support for PyQt5"
 HOMEPAGE="https://github.com/Python-SIP/sip https://pypi.org/project/PyQt5-sip/"
-SRC_URI="https://files.pythonhosted.org/packages/e0/5d/778b6bb5d65c32e40ab8bd2b40e218108a31e323c5e8c026895da7833444/pyqt5_sip-12.20.1.tar.gz -> pyqt5_sip-12.20.1.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/be/49/f42cbe1c9c2763ef2c46c89971d72741fe948cb0e77cde01f1eaf2e67782/pyqt5_sip-12.20.2.tar.gz -> pyqt5_sip-12.20.2.tar.gz"
 
 DEPEND=""
 IUSE=""
 SLOT="0"
 LICENSE=""
 KEYWORDS="*"
-S="${WORKDIR}/PyQt5_sip-12.20.1"
+S="${WORKDIR}/PyQt5_sip-12.20.2"

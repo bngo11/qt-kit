@@ -7,14 +7,14 @@ inherit distutils-r1
 
 DESCRIPTION="The PyQt build system"
 HOMEPAGE="None https://pypi.org/project/PyQt-builder/"
-SRC_URI="https://files.pythonhosted.org/packages/b3/e7/f80f910dc39d8f87fd567ac22bc0921ed1c8950c4e898c2f6b3868f2c4c9/pyqt_builder-1.21.0.tar.gz -> pyqt_builder-1.21.0.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/41/8a/7422250da3d670b11063823f830a97cbce388a2f43b741c99d56e007df02/pyqt_builder-1.22.0.tar.gz -> pyqt_builder-1.22.0.tar.gz"
 
 DEPEND=""
 IUSE=""
 SLOT="0"
 LICENSE=""
 KEYWORDS="*"
-S="${WORKDIR}/PyQt-builder-1.21.0"
+S="${WORKDIR}/PyQt-builder-1.22.0"
 
 post_src_unpack() {
 	mv pyqt_builder-* "${S}"
