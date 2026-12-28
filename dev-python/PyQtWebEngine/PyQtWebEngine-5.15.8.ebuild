@@ -7,7 +7,7 @@ inherit python-r1 qmake-utils
 
 DESCRIPTION="Python bindings for QtWebEngine"
 HOMEPAGE="https://www.riverbankcomputing.com/software/pyqtwebengine/ https://pypi.org/project/PyQtWebEngine/"
-SRC_URI="https://files.pythonhosted.org/packages/18/e8/19a00646866e950307f8cd73841575cdb92800ae14837d5821bcbb91392c/PyQtWebEngine-5.15.7.tar.gz -> PyQtWebEngine-5.15.7.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/69/da/3f8de3abd4a447695c74ba528957c27ab791e10ea4fa11867d5fa0aab487/pyqtwebengine-5.15.8.tar.gz -> pyqtwebengine-5.15.8.tar.gz"
 
 LICENSE="GPL-3"
 SLOT="0"

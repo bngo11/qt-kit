@@ -7,7 +7,7 @@ inherit python-r1 qmake-utils
 
 DESCRIPTION="Python bindings for the Qt framework"
 HOMEPAGE="https://www.riverbankcomputing.com/software/pyqt/ https://pypi.org/project/PyQt5/"
-SRC_URI="https://files.pythonhosted.org/packages/0e/07/c9ed0bd428df6f87183fca565a79fee19fa7c88c7f00a7f011ab4379e77a/PyQt5-5.15.11.tar.gz -> PyQt5-5.15.11.tar.gz"
+SRC_URI="https://files.pythonhosted.org/packages/c8/76/51d28baafbc600c8327f75231869fec8cf2b137fd7f1e82596bfe0ca500b/pyqt5-5.15.13.tar.gz -> pyqt5-5.15.13.tar.gz"
 
 LICENSE="GPL-3"
 SLOT="0"
