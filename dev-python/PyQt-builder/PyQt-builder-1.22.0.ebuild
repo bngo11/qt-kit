@@ -6,13 +6,13 @@ PYTHON_COMPAT=( python3+ )
 inherit distutils-r1
 
 DESCRIPTION="The PyQt build system"
-HOMEPAGE="None https://pypi.org/project/PyQt-builder/"
+HOMEPAGE="https://pypi.org/project/PyQt-builder/"
 SRC_URI="https://files.pythonhosted.org/packages/41/8a/7422250da3d670b11063823f830a97cbce388a2f43b741c99d56e007df02/pyqt_builder-1.22.0.tar.gz -> pyqt_builder-1.22.0.tar.gz"
 
 DEPEND=""
 IUSE=""
 SLOT="0"
-LICENSE=""
+LICENSE="BSD-2"
 KEYWORDS="*"
 S="${WORKDIR}/PyQt-builder-1.22.0"
 
